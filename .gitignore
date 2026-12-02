@@ -1,0 +1,41 @@
+# Configuracao privada; apenas o modelo e publico.
+.env
+.env.*
+!.env.example
+.envrc
+
+# Fotos e capturas pessoais: versionar somente as instrucoes.
+data/referencias/*
+!data/referencias/LEIA-ME.txt
+captures/
+capturas/
+screenshots/
+
+# Credenciais locais e material de autenticacao.
+.aws/
+.azure/
+.ssh/
+secrets/
+credentials/
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.secrets.json
+
+# Backups, pacotes e artefatos locais.
+*.bak
+*.backup
+*.zip
+*.7z
+*.tar
+*.gz
+node_modules/
+coverage/
+*.log
+dist/
+runtime/
+.DS_Store
+Thumbs.db

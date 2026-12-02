@@ -1,0 +1,7 @@
+Coloque aqui fotos autorizadas: ana.jpg, bruno.png, carlos.jpeg.
+Cada arquivo deve conter exatamente um rosto.
+Nome: letras (inclusive acentos), números, espaços internos, hífen ou sublinhado; começar por letra.
+Fotos com o mesmo nome e extensões diferentes (ana.jpg e ana.png) representam a mesma pessoa.
+JPEG e PNG, entre 1 KB e 6 MB. Limite didático: 10 imagens.
+As imagens são privadas, não são servidas pelo HTTP e estão no .gitignore.
+Não há fotos de pessoas incluídas na entrega.

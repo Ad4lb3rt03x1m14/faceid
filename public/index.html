@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Azure Face · Identificação de teste</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">MICROSOFT AZURE FACE · EXEMPLO PARA DESENVOLVEDORES · V1.2.0</p>
+    <h1>Quem está na imagem?</h1>
+    <p>Compare uma captura com as pessoas cadastradas na pasta de referências.</p>
+    <p class="notice">Demonstração sem banco e sem prova de vida. Uma foto pode ser reconhecida; este exemplo não libera acesso nem autentica usuários.</p>
+    <section aria-labelledby="capture-title">
+      <h2 id="capture-title">1. Prepare a imagem</h2>
+      <p>Use uma imagem com apenas um rosto, de frente e com boa iluminação.</p>
+      <div class="preview">
+        <video id="video" autoplay playsinline muted hidden aria-label="Prévia da câmera"></video>
+        <img id="preview" alt="Imagem selecionada para identificação" hidden>
+        <p id="placeholder">Sua imagem aparecerá aqui.</p>
+      </div>
+      <div class="actions">
+        <button id="camera" type="button">Abrir câmera</button>
+        <button id="capture" type="button" disabled>Capturar foto</button>
+        <button id="stop" type="button" disabled>Fechar câmera</button>
+      </div>
+      <label for="file">Ou selecione uma foto JPEG ou PNG (1 KB a 6 MB)</label>
+      <input id="file" type="file" accept="image/jpeg,image/png">
+    </section>
+    <section aria-labelledby="result-title">
+      <h2 id="result-title">2. Identifique a pessoa</h2>
+      <p>A imagem será enviada ao Azure Face para comparação com as referências.</p>
+      <label for="interval">Intervalo entre comparações automáticas</label>
+      <select id="interval">
+        <option value="10">10 segundos</option>
+        <option value="20" selected>20 segundos</option>
+        <option value="30">30 segundos</option>
+        <option value="60">60 segundos</option>
+      </select>
+      <p>O intervalo começa após cada resposta. Cada ciclo envia uma foto nova ao Azure e consome chamadas do recurso.</p>
+      <button id="automatic" class="primary" type="button">Iniciar comparação automática</button>
+      <p id="auto-status" role="status" aria-live="polite">Automático desativado.</p>
+      <button id="identify" class="primary" type="button" disabled>Identificar pessoa</button>
+      <button id="clear" type="button">Limpar</button>
+      <div id="result" role="status" aria-live="polite">Selecione ou capture uma imagem para começar.</div>
+    </section>
+  </main>
+</body>
+</html>
